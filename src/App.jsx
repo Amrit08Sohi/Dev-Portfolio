@@ -40,6 +40,7 @@ import HeroSection from "./components/HeroSection";
 import About from "./components/About";
 import Skills from "./components/Skills";
 import Projects from "./components/Projects";
+import Experience from "./components/Experience";
 const schema = z.object({
   name: z.string().min(2, "Please enter your name"),
   email: z.string().email("Please enter a valid email"),
@@ -211,7 +212,9 @@ export default function App() {
             ))}
           </div>
         </section> */}
-        <section
+        {/* Experience Section */}
+        <Experience/>
+        {/* <section
           id="experience"
           className="wrap section experience-layout"
           data-testid="experience-section"
@@ -245,7 +248,7 @@ export default function App() {
               </Reveal>
             ))}
           </div>
-        </section>
+        </section> */}
         <section
           id="achievements"
           className="wrap section"
